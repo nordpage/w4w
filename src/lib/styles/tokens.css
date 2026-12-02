@@ -1,0 +1,36 @@
+:root {
+    /* Colors */
+    --color-primary-dark: #2E3604;
+    --color-primary: #4E5E07;
+    --color-accent: #E19D29;
+    --color-surface: #D8D2CF;
+    --color-muted: #8D8179;
+    --color-background: #F4EEE3;
+    --color-sidebar: #2F3418;
+    --color-text: #22241C;
+
+    /* Typography */
+    --font-heading: 'Manrope', sans-serif;
+    --font-body: 'Golos Text', sans-serif;
+
+    /* Spacing */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+
+    /* Layout */
+    --sidebar-width: 260px;
+    --container-width: 1440px;
+
+    /* Borders */
+    --border-radius: 4px;
+    --border-color: #D8D2CF;
+
+    /* Animation */
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms ease;
+}
