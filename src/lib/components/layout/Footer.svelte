@@ -6,7 +6,7 @@
 	let links = $derived([
 		{ label: t('guidelines', locale), href: localizedHref('/guidelines', locale) },
 		{ label: t('contact', locale), href: localizedHref('/contact', locale) },
-		{ label: t('socials', locale), href: localizedHref('/socials', locale) }
+		{ label: t('socials', locale), href: localizedHref('/contact', locale) + '#socials' }
 	]);
 </script>
 
